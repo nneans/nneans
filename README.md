@@ -38,13 +38,13 @@ B.S. in Statistics, Pusan National University
 ## Projects
 
 - **Automated E-Commerce Review Collection & AI Sentiment Category Classification Dashboard**  
-  2026.10–11 · BB INNOVATION Co., Ltd.
+  2026.10–11 · BB INNOVATION Co., Ltd. · [![BiBim](https://img.shields.io/badge/BiBim-181717?logo=github)](https://github.com/nneans/BiBim)
 
 - **AI Motion Analysis-Based Shop-Floor Standard Work Instruction System**  
   2026.05–07 · GOMOTEC Co., Ltd.
 
 - **Quantitative Analysis of Korean Recipes & AI-Based Flavor Module Structuring**  
-  2025.10–12 · WAVE&VIBE Co., Ltd. · [GitHub ›](https://github.com/nneans/k-recipe2vec)
+  2025.10–12 · WAVE&VIBE Co., Ltd. · [![k-recipe2vec](https://img.shields.io/badge/k--recipe2vec-181717?logo=github)](https://github.com/nneans/k-recipe2vec)
 
 ---
 
