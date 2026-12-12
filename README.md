@@ -27,7 +27,7 @@ B.S. in Statistics, Pusan National University
   2026.08 · Minister of Patriots and Veterans Affairs Award · Top 5
 
 - **B.D.A × Korea East-West Power × 60Hz Wind Power Forecasting Competition**  
-  2025.12 · Korea East-West Power & 60Hz Award
+  2025.12 · Korea East-West Power President's Award · Top 15 / 272
 
 - **Industry–Academia Industrial Mathematics & Data Exploration Competition**  
   2025.11 · PNU Industrial Mathematics Center Director's Award · Top 3
