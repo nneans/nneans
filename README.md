@@ -17,8 +17,8 @@ B.S. in Statistics, Pusan National University
 
 ## Awards
 
-- **POSTECH OIBC Challenge × 6th POSTECH–KAIST–UNIST AI & Data Science Competition**  
-  2026.12 · POSTECH OIBC & H Energy Award · Top 3
+- **POSTECH OIBC Challenge × 6th POSTECH–UNIST–KAIST AI & Data Science Competition**  
+  2026.12 · POSTECH OIBC Director's Award · Top 3
 
 - **KOSSDA Undergraduate Data Visualization Contest**  
   2026.08 · SNU KOSSDA Director's Award · Top 7
